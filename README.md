@@ -11,6 +11,8 @@
 
 **Token Elevation Shadows** is a lightweight, system-agnostic module that automatically generates 2.5D drop shadows for tokens based on their elevation. There is an optional game setting to only apply elevation shadows if the token has a specific status/active effect, e.g. `fly` applied.
 
+![The same token at ground level and at 10 ft elevation, showing how its shadow moves](assets/screenshots/token-elevation-shadows.png)
+
 It has the ability to strip away the baked-in drop shadows often found on standard token art. This makes sure the token has a clean, consistent silhouette whether it is walking on the ground or flying above it, without requiring manual image editing.
 
 It is computationally too difficult to cast real shadows from lights, so the module maintains the same shadows for tokens whether they are indoors or out. Instead, it applies a "dampener" to the effect when the token is indoors so the shadow is reduced.
